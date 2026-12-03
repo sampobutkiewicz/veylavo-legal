@@ -26,6 +26,7 @@ Veylavo is responsible for the personal information described in this policy. Yo
 - Your health information is processed on your iPhone and Apple Watch. It is not sent to Veylavo or stored on any Veylavo server.
 - Veylavo does not include third-party analytics or advertising tools.
 - We do not sell, rent or share your health information, use it for advertising, or provide it to data brokers.
+- Sensitive personal entries are stored locally and excluded from device backups.
 - Payments are handled by Apple. We never receive your payment card or banking details.
 
 The rest of this policy explains these points in detail.
@@ -62,15 +63,16 @@ This information is used only to personalize your experience and is stored on yo
 Veylavo has no user accounts and does not operate a cloud database for your information.
 
 - **On your device.** Your preferences, entries and calculated results are stored locally in Veylavo's storage on your iPhone.
-- **Apple Watch.** If you use the Apple Watch companion, some information is exchanged directly between your iPhone and your paired Apple Watch so that companion features work. This exchange uses Apple's device-to-device communication and does not go through any Veylavo server.
-- **Device backups.** Like most iPhone apps, Veylavo's locally stored data may be included in your device backups, such as iCloud Backup or a backup to your computer, depending on your backup settings. Those backups are created and managed by Apple and by you, not by Veylavo, and are subject to Apple's terms and privacy policy. HealthKit data itself is stored and backed up by Apple Health under Apple's own protections. You can manage iCloud Backup in Settings → [your name] → iCloud.
+- **Apple Watch.** If you use the Apple Watch companion, some information is exchanged between your iPhone and your paired Apple Watch so that companion features work. This exchange uses Apple's device communication services and does not go through any Veylavo server.
+- **Device backups.** Veylavo excludes locally stored health history, recovery check-ins, journal entries, lifestyle answers and other sensitive personal entries from device backups. This information stays on your device and may be lost if you delete the app, reset your device or move to a new iPhone. Non-sensitive preferences, such as appearance and dashboard layout, may still be included in device backups. Information stored independently in Apple Health remains subject to Apple's own storage, synchronization and backup protections.
+- **Previous backups.** Device backups created using earlier versions of Veylavo may contain previously stored information. Veylavo cannot retroactively modify or remove existing device backups. You can manage these backups through your Apple device settings.
 - **Security.** Veylavo relies on the security protections built into iOS and watchOS. No method of electronic storage is completely secure, so we encourage you to protect your devices with a passcode, Face ID or Touch ID, and to keep them up to date.
 
 ### 6. Information we do not collect
 
 Veylavo does not include third-party analytics, advertising, tracking or attribution software, and it does not track you across other companies' apps or websites.
 
-**Apple-provided diagnostics.** If you have chosen in your device settings to share analytics with app developers (Settings → Privacy & Security → Analytics & Improvements), Apple may give us aggregated crash reports and app usage statistics through App Store Connect. Apple controls this sharing, and you can turn it off at any time in those settings.
+**Apple-provided diagnostics.** If you have chosen in your device settings to share analytics with app developers (Settings → Privacy & Security → Analytics & Improvements), Apple may give us crash reports and app usage statistics through App Store Connect. Apple controls this sharing, and you can turn it off at any time in those settings.
 
 ### 7. Sharing that you choose
 
@@ -92,8 +94,9 @@ Veylavo offers optional reminders, such as morning check-in notifications. These
 
 Information stored by Veylavo stays on your device until you clear it or delete the app.
 
-- **In the app:** You can clear saved trends, check-ins and journal entries using the privacy controls in Veylavo's settings.
-- **Delete the app:** Deleting Veylavo removes its locally stored data from that device. Copies may remain in device backups you made earlier, until those backups are deleted or replaced.
+- **In the app:** You can manage your saved information using the available controls in Veylavo.
+- **Delete the app:** Deleting Veylavo removes its locally stored app data from that device. Copies may remain in device backups created using earlier versions of Veylavo until those backups are deleted or replaced.
+- **Changing devices:** Sensitive personal entries and locally stored health history are excluded from device backups and may not transfer when you move to a new iPhone.
 - **Apple Health:** Deleting Veylavo does not delete data stored in Apple Health, because that data belongs to the Health app. You can manage or delete it in the Health app.
 - **Subscriptions:** Deleting Veylavo does **not** cancel your subscription. See [Managing your subscription](#managing-your-subscription).
 
@@ -101,7 +104,7 @@ Information stored by Veylavo stays on your device until you clear it or delete 
 
 If you email us, we receive your email address and anything you choose to include in your message. We use this only to reply to you and provide support. We do not add you to marketing lists.
 
-Our email service is provided by Google (Gmail), so Google processes these messages under its own terms and privacy policy. We keep support emails only as long as reasonably needed to help you, and we will delete your messages on request.
+Our email service is provided by Google (Gmail), so Google processes these messages under its own terms and privacy policy. We keep support emails only as long as reasonably needed to help you, and we will delete your messages on request, subject to applicable legal obligations.
 
 Please don't send sensitive medical information by email unless it is necessary for your request.
 
@@ -109,9 +112,9 @@ Please don't send sensitive medical information by email unless it is necessary 
 
 Depending on where you live, you may have rights to access, correct, delete, restrict or object to the processing of your personal information, or to receive a copy of it. You also have the right not to be discriminated against for using these rights.
 
-Because Veylavo keeps your health and wellness information on your device and not with us, **we do not hold a copy of it.** That means you can access, export and delete it yourself, using the app, the Health app and your device settings, as described above.
+Because Veylavo keeps your health and wellness information on your device and not with us, **we do not hold a copy of it.** You can manage your information using the available controls in Veylavo, the Health app and your device settings.
 
-The only personal information we may hold is what you send us by email. To make a privacy request about that information, or to ask any privacy question, contact us at [VeylavoHealth@gmail.com](mailto:VeylavoHealth@gmail.com). We will respond within the time required by the law that applies to you. If you are not satisfied with our response, you may have the right to complain to your local data protection authority.
+The personal information we may hold includes information you voluntarily send us by email. To make a privacy request about that information, or to ask any privacy question, contact us at [VeylavoHealth@gmail.com](mailto:VeylavoHealth@gmail.com). We will respond within the time required by the law that applies to you. If you are not satisfied with our response, you may have the right to complain to your local data protection authority.
 
 ### 13. Children's privacy
 
@@ -119,7 +122,7 @@ Veylavo is not directed to children under 13, and we do not knowingly collect pe
 
 Users under 18 should use Veylavo only with permission from a parent or legal guardian, where required by law.
 
-Some wellness calculations, such as fitness-age estimates, may be unavailable for younger users when suitable reference data is not available.
+Some wellness calculations, such as fitness-age estimates, may be unavailable for younger users when suitable reference data is not available. Veylavo Age fitness estimates currently use adult reference data for ages 20–79.
 
 ### 14. Changes to this policy
 
@@ -144,6 +147,7 @@ Veylavo is intended for general information, fitness and wellness purposes only.
 - **Not a medical device.** Veylavo is not a medical device, and it is not intended to diagnose, treat, cure, monitor or prevent any disease or medical condition.
 - **Estimates, not measurements.** Recovery scores, sleep scores, longevity insights and fitness-age estimates are wellness estimates. They are calculated from data provided by your devices and by you. They are not medical diagnoses, clinically validated biological age measurements or predictions of life expectancy.
 - **Depends on your data.** Results depend on the accuracy and completeness of data from Apple Health, your Apple Watch and your own entries, and may be inaccurate or incomplete.
+- **Limited information.** Estimates calculated using limited information may be less reliable. Veylavo's scores should not be used as the sole basis for decisions about your health, exercise or recovery.
 - **Not professional advice.** Veylavo is not a substitute for professional medical advice, diagnosis or treatment. Always consult a qualified healthcare professional about medical concerns, and before making changes to your exercise, sleep, diet or medication. Do not ignore professional medical advice or delay seeking it because of something you saw in Veylavo.
 - **Not for emergencies.** Do not rely on Veylavo in a medical emergency. If you think you may be having a medical emergency, call your local emergency number right away.
 
@@ -157,14 +161,17 @@ Veylavo offers a free **Simple** mode and an optional **Veylavo Advanced** subsc
 | Veylavo Advanced — Annual | $27.99 | 1 year, auto-renewing |
 
 - **Local pricing.** Prices are in U.S. dollars and may vary by country or region, and may include applicable taxes. The App Store shows the exact price in your local currency before you confirm a purchase.
-- **Free trial.** Eligible new subscribers may receive a 7-day free trial. Eligibility is determined by Apple. If you don't cancel at least 24 hours before the trial ends, the trial converts to a paid subscription and you are charged.
+- **Free trial.** Eligible subscribers may receive a 7-day free trial. Eligibility is determined by Apple. If you don't cancel at least 24 hours before the trial ends, the trial converts to a paid subscription and you are charged.
 - **Payment.** Payment is charged to your Apple Account when you confirm the purchase, or when the free trial ends.
-- **Automatic renewal.** Your subscription renews automatically at the same price and for the same period unless you cancel at least 24 hours before the end of the current period. Your Apple Account is charged for renewal within 24 hours before the current period ends.
+- **Automatic renewal.** Your subscription renews automatically unless you cancel at least 24 hours before the end of the current period. Your Apple Account is charged for renewal within 24 hours before the current period ends. Renewal pricing is subject to the terms displayed by Apple and any applicable price changes.
 - **Unused trial time.** If you buy a subscription during a free trial, any unused part of the trial is forfeited, where applicable.
+- **Promotional offers.** Veylavo may provide promotional subscription offers or offer codes through Apple. Eligibility, duration, pricing and renewal conditions are displayed by Apple when you redeem an offer.
 
 #### Managing your subscription
 
-You can manage or cancel your subscription at any time in **Settings → [your name] → Subscriptions** on your iPhone, or in your Apple Account settings. If you cancel, you keep Advanced access until the end of your current paid period. Deleting the app does not cancel your subscription.
+You can manage or cancel your subscription at any time in **Settings → [your name] → Subscriptions** on your iPhone, or in your Apple Account settings. Access after cancellation is subject to Apple's subscription terms. Deleting the app does not cancel your subscription.
+
+You can restore eligible previous purchases using the Restore Purchases option in Veylavo.
 
 Apple handles refunds under its own policies. You can request one at [reportaproblem.apple.com](https://reportaproblem.apple.com).
 
@@ -175,6 +182,7 @@ Apple handles refunds under its own policies. You can request one at [reportapro
 For privacy questions, support or other concerns, contact:
 
 **Veylavo** — Sam Pobutkiewicz, independent developer
+
 Email: [VeylavoHealth@gmail.com](mailto:VeylavoHealth@gmail.com)
 
 ---
